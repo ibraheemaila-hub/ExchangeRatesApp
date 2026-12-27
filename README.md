@@ -75,8 +75,8 @@
 2. تأكد من وجود ملفات JSON الخمسة (`2026-12-01` حتى `2026-12-05`) داخل مجلد `Data`، وأن خاصية `Copy to Output Directory` مضبوطة على `Copy always` أو `Copy if newer`.
 3. نفّذ **Clean** ثم **Rebuild Solution** للتأكد من عدم وجود أخطاء برمجية.
 4. شغّل التطبيق وسجّل الدخول باستخدام (`Admin` / `123`).
-
 ## المصادر الإضافية
 - Microsoft Learn — Windows Forms (.NET Framework)
 - Newtonsoft.Json Documentation
 - GitHub Docs — Managing Repositories & README.md
+- المساعد الذكي (Google Gemini) — كأداة مساعدة في مراجعة الأكواد، وتوضيح بعض المفاهيم البرمجية، وتنظيم هيكلية التوثيق.
